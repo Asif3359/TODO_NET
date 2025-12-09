@@ -1,0 +1,6 @@
+@Web_NET_HostAddress = http://localhost:5193
+
+GET {{Web_NET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
